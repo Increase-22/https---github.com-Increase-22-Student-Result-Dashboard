@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exam Result Dashboard</title>
+    <link rel="stylesheet" href="./resultdashboard.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <!-- Header -->
+      <div class="header">
+        <h1>Exam Results Dashboard</h1>
+        <div class="exam-term">2nd Term • 2025</div>
+      </div>
+
+      <!-- Student Info -->
+      <div class="student-info">
+        <div>
+          <strong>Student Name:</strong>
+          <span>Obot, Joseph Aniedi</span>
+        </div>
+        <div>
+          <strong>Class:</strong>
+          <span>Grade 10 - B</span>
+        </div>
+        <div>
+          <strong>Exam Session:</strong>
+          <span>2025 • Semester 1</span>
+        </div>
+      </div>
+
+      <!-- Results Table -->
+      <table>
+        <thead>
+          <tr>
+            <th>Subject</th>
+            <th>Lecturer</th>
+            <th>Score</th>
+            <th>Grade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-label="Subject">Mathematics</td>
+            <td data-label="Lecturer">Mrs. Wilson</td>
+            <td data-label="Score">92</td>
+            <td data-label="Grade"><span class="grade A">A</span></td>
+          </tr>
+          <tr>
+            <td data-label="Subject">English</td>
+            <td data-label="Lecturer">Mr. Smith</td>
+            <td data-label="Score">78</td>
+            <td data-label="Grade"><span class="grade B">B</span></td>
+          </tr>
+          <tr>
+            <td data-label="Subject">Biology</td>
+            <td data-label="Lecturer">Dr. Clark</td>
+            <td data-label="Score">65</td>
+            <td data-label="Grade"><span class="grade C">C</span></td>
+          </tr>
+          <tr>
+            <td data-label="Subject">History</td>
+            <td data-label="Lecturer">Mrs. Taylor</td>
+            <td data-label="Score">55</td>
+            <td data-label="Grade"><span class="grade D">D</span></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Summary -->
+      <div class="summary">
+        <div>
+          <h3>Overall Performance</h3>
+          <span
+            >Good <br />
+            strong understanding of core subjects</span
+          >
+        </div>
+        <div>
+          <h3>Strength</h3>
+          <span
+            >Mathematics <br />
+            Outstanding performance</span
+          >
+        </div>
+        <div>
+          <h3>Improvement Area</h3>
+          <span
+            >History <br />
+            Needs revision & practice</span
+          >
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,147 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f4f6fc;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 1.5rem;
+}
+
+.dashboard-container {
+  max-width: 1200px;
+  margin: auto;
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 1rem;
+}
+.header h1 {
+  font-size: 1.6rem;
+  color: #1e293b;
+}
+
+.exam-term {
+  background: #2563eb;
+  color: #fff;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+/* Student Info */
+.student-info {
+  background: #f8fafc;
+  padding: 1rem;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.student-info div {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+thead {
+  background: #e2e8f0;
+}
+
+th,
+td {
+  padding: 1rem;
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+th {
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  color: #475569;
+  letter-spacing: 0.03em;
+}
+
+tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+  transition: background 0.2s ease-in-out;
+}
+
+tbody tr:hover {
+  background: #f1f5f9;
+}
+
+.grade {
+  font-weight: 600;
+  padding: 0.4rem 0.7rem;
+  border-radius: 5px;
+  font-size: 0.88rem;
+}
+.grade.A {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.grade.B {
+  background: #fef9c3;
+  color: #92400е;
+}
+
+.grade.C {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.grade.D {
+  background: #fde2e2;
+  color: #991b1b;
+}
+
+/* Summary Panel */
+.summary {
+  margin-top: 2rem;
+  background: #f1f5f9;
+  padding: 1.5rem;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.summary div h3 {
+  font-size: 1rem;
+  color: #1e293b;
+}
+
+.summary div span {
+  font-size: 0.9rem;
+  color: #475569;
+}
